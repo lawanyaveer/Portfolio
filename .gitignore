@@ -1,0 +1,69 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json.lock
+*.pid
+*.seed
+*.pid.lock
+
+# Vite
+dist/
+.vite/
+vite.svg
+node_modules/.vite/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Vercel (CLI stores project/team info here — don’t commit)
+.vercel/
+
+# Testing / Coverage
+coverage/
+*.lcov
+.cypress-cache/
+cypress/screenshots/
+cypress/videos/
+
+# Logs
+logs/
+*.log
+.log.
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# OS junk
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+._*
+
+# Editors / IDE
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+.idea/
+*.iml
+
+# TypeScript
+*.tsbuildinfo
+
+# Misc
+*.swp
+*.swo
+*.tmp
+.cache/
+.parcel-cache/
+.temp/
+tmp/
+node_modules
